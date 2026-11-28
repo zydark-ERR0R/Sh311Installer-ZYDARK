@@ -1,1 +1,139 @@
 
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مثبّت شل</string>
+    <string name="install_with">تثبيت باستخدام مثبّت شل</string>
+
+    <!-- Main screen -->
+    <string name="hero_title">تثبيت تطبيق</string>
+    <string name="hero_subtitle">اختر ملف APK أو حزمة مقسمة (APKS / XAPK / APKM). يمكنك أيضاً فتح ملفات APK من أي مدير ملفات واختيار مثبّت شل.</string>
+    <string name="choose_file">اختر APK أو حزمة</string>
+    <string name="backend_section">خادم التثبيت</string>
+    <string name="backend_section_hint">تتم عمليات التثبيت كمستخدم الشل (مثل adb install)، لذا تتجاوز شاشة \"المصادر غير المعروفة\" / التثبيت الجانبي المتقدم.</string>
+
+    <string name="active_ready_title">جاهز للتثبيت</string>
+    <string name="active_ready_subtitle">يستخدم %1$s</string>
+    <string name="active_none_title">لا يوجد خادم جاهز</string>
+    <string name="active_none_subtitle">قم بإعداد Shizuku أو ADB اللاسلكي أو Root أدناه.</string>
+
+    <string name="shizuku_title">Shizuku</string>
+    <string name="shizuku_desc">موصى به. ابدأ Shizuku عبر تصحيح الأخطاء اللاسلكي (بدون root، بدون كمبيوتر)، ثم امنح الوصول أدناه.</string>
+    <string name="shizuku_not_installed">غير مثبت</string>
+    <string name="shizuku_not_running">مثبت، لكنه لا يعمل</string>
+    <string name="shizuku_no_permission">يعمل — يحتاج إذن</string>
+    <string name="shizuku_ready_shell">جاهز (شل)</string>
+    <string name="shizuku_ready_root">جاهز (root)</string>
+    <string name="open_shizuku">فتح Shizuku</string>
+    <string name="grant_permission">منح الوصول</string>
+    <string name="get_shizuku">الحصول على Shizuku</string>
+
+    <string name="adb_title">ADB لاسلكي (على الجهاز)</string>
+    <string name="adb_desc">أندرويد 11+. فعّل تصحيح الأخطاء اللاسلكي، واقترن مرة واحدة برمز الاقتران، ثم اتصل — كل ذلك على هذا الجهاز، بدون كمبيوتر.</string>
+    <string name="adb_not_paired">غير مقترن</string>
+    <string name="adb_paired">مقترن — غير متصل</string>
+    <string name="adb_connected">متصل على المنفذ %1$d</string>
+    <string name="pairing_port_hint">منفذ الاقتران</string>
+    <string name="pairing_code_hint">رمز الاقتران</string>
+    <string name="pair">اقتران</string>
+    <string name="connect_port_hint">منفذ الاتصال</string>
+    <string name="connect">اتصال</string>
+    <string name="disconnect">قطع الاتصال</string>
+    <string name="auto_detect_ports">اكتشاف المنافذ تلقائياً</string>
+    <string name="open_developer_options">فتح خيارات المطور</string>
+    <string name="adb_setup">إعداد ADB اللاسلكي</string>
+    <string name="adb_hide_setup">إخفاء الإعداد</string>
+    <string name="adb_instructions">في خيارات المطور → تصحيح الأخطاء اللاسلكي: اضغط \"اقتران الجهاز برمز اقتران\" لإظهار منفذ ورمز الاقتران (أبقِ هذه النافذة مفتوحة، استخدم الشاشة المنقسمة). يظهر منفذ الاتصال على شاشة تصحيح الأخطاء اللاسلكي الرئيسية.</string>
+
+    <string name="root_title">Root (su)</string>
+    <string name="root_desc">للأجهزة المروتة. يستخدم su لتشغيل pm مباشرة.</string>
+    <string name="root_unknown">لم يتم الفحص</string>
+    <string name="root_available">متاح</string>
+    <string name="root_unavailable">غير متاح</string>
+    <string name="check_root">فحص root</string>
+
+    <string name="options_section">خيارات التثبيت</string>
+    <string name="opt_downgrade">السماح بالتخفيض</string>
+    <string name="opt_downgrade_sub">تثبيت إصدارات أقدم فوق الأحدث (pm -d)</string>
+    <string name="opt_grant">منح كل أذونات وقت التشغيل</string>
+    <string name="opt_grant_sub">تخطي طلبات الأذونات عند التشغيل الأول (pm -g)</string>
+    <string name="opt_bypass">تجاوز حظر SDK المستهدف المنخفض</string>
+    <string name="opt_bypass_sub">إعادة محاولة تلقائية للتطبيقات القديمة المحظورة على أندرويد 14+</string>
+    <string name="backend_preference">الخادم المفضل</string>
+    <string name="backend_auto">تلقائي (Shizuku → ADB → Root)</string>
+
+    <string name="about">مثبّت شل يثبت ملفات APK بصلاحيات مستوى الشل عبر Shizuku أو ADB اللاسلكي على الجهاز أو root. لا يستخدم واجهة PackageInstaller القياسية ولا يحتاج أبداً إلى إذن \"تثبيت تطبيقات غير معروفة\".</string>
+    <string name="view_source">عرض المصدر على GitHub</string>
+
+    <!-- Install popup -->
+    <string name="install_title">تثبيت التطبيق</string>
+    <string name="preparing">جارٍ التحضير…</string>
+    <string name="copying_file">جارٍ نسخ الملف…</string>
+    <string name="extracting_bundle">جارٍ استخراج الحزمة المقسمة…</string>
+    <string name="parsing_apk">جارٍ قراءة APK…</string>
+    <string name="install">تثبيت</string>
+    <string name="installing">جارٍ التثبيت…</string>
+    <string name="installing_app">جارٍ تثبيت التطبيق…</string>
+    <string name="cancel">إلغاء</string>
+    <string name="open_app">فتح</string>
+    <string name="done">تم</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="close">إغلاق</string>
+    <string name="details">التفاصيل</string>
+    <string name="hide_details">إخفاء التفاصيل</string>
+    <string name="full_log">السجل الكامل</string>
+    <string name="install_log">سجل التثبيت</string>
+    <string name="install_log_hint">مخرجات مدير الحزم المباشرة، الملفات المكتوبة، أحداث الجلسة، وتفاصيل النتيجة.</string>
+    <string name="install_options">خيارات التثبيت</string>
+    <string name="no_extra_options">لا خيارات إضافية</string>
+    <string name="extra_options_count">%1$d خيار إضافي محدد</string>
+    <string name="opt_allow_test">السماح بحزمة اختبار فقط</string>
+    <string name="opt_all_users">التثبيت لكل المستخدمين</string>
+    <string name="opt_dont_kill">عدم إيقاف التطبيق قيد التشغيل</string>
+    <string name="opt_update_ownership">طلب ملكية التحديث</string>
+    <string name="uninstall_existing">إلغاء تثبيت التطبيق الموجود</string>
+    <string name="uninstall_confirm_title">إلغاء تثبيت %1$s؟</string>
+    <string name="uninstall_confirm_msg">هذا يزيل التطبيق وبياناته للمستخدم الحالي. لا يمكن التراجع عن ذلك.</string>
+    <string name="uninstall">إلغاء التثبيت</string>
+    <string name="install_success">تم التثبيت بنجاح</string>
+    <string name="install_success_popup">تم تثبيت التطبيق.</string>
+    <string name="install_failed">فشل التثبيت</string>
+    <string name="install_failed_popup">لم يتم تثبيت التطبيق.</string>
+    <string name="install_question">هل تريد تثبيت هذا التطبيق؟</string>
+    <string name="update_question">هل تريد تحديث هذا التطبيق؟</string>
+    <string name="downgrade_question">هل تريد تخفيض إصدار هذا التطبيق؟</string>
+    <string name="same_version_question">هذا الإصدار مثبت بالفعل. إعادة تثبيته؟</string>
+    <string name="not_installed">غير مثبت</string>
+    <string name="installed_version">المثبت: %1$s</string>
+    <string name="update_available">تحديث: %1$s → %2$s</string>
+    <string name="downgrade_warning">تخفيض: %1$s → %2$s</string>
+    <string name="same_version">نفس الإصدار مثبت (%1$s)</string>
+    <string name="splits_count">%1$d ملف APK</string>
+    <string name="single_apk">APK واحد</string>
+    <string name="sdk_range">minSdk %1$d · targetSdk %2$d</string>
+    <string name="backend_line">الخادم: %1$s</string>
+    <string name="no_backend_short">لا يوجد جاهز</string>
+    <string name="log">السجل</string>
+    <string name="log_credit">صنع بواسطة MoshEZeeD</string>
+    <string name="working">جارٍ العمل…</string>
+
+    <!-- Errors / toasts -->
+    <string name="err_no_backend">لا يوجد خادم تثبيت جاهز. قم بإعداد Shizuku أو ADB اللاسلكي أو Root على الشاشة الرئيسية أولاً.</string>
+    <string name="err_open_file">تعذر فتح الملف المحدد.</string>
+    <string name="err_not_apk">هذا الملف ليس APK أو حزمة مقسمة مدعومة.</string>
+    <string name="err_no_apks_in_bundle">لم يتم العثور على ملفات APK داخل الحزمة.</string>
+    <string name="err_pair_fields">أدخل منفذ الاقتران ورمز الاقتران المكون من 6 أرقام.</string>
+    <string name="err_connect_port">أدخل منفذ الاتصال الظاهر على شاشة تصحيح الأخطاء اللاسلكي.</string>
+    <string name="pairing_success">تم الاقتران بنجاح. الآن اتصل باستخدام منفذ الاتصال.</string>
+    <string name="pairing_failed">فشل الاقتران. تحقق من المنفذ والرمز، وأبقِ نافذة الاقتران مفتوحة.</string>
+    <string name="connect_success">تم الاتصال بـ ADB.</string>
+    <string name="scanning">جارٍ البحث عن خدمات تصحيح الأخطاء اللاسلكي…</string>
+    <string name="scan_done">انتهى البحث.</string>
+    <string name="root_granted">وصول root متاح.</string>
+    <string name="root_denied">وصول root غير متاح.</string>
+    <string name="uninstalled">تم إلغاء التثبيت.</string>
+    <string name="cancelled">تم الإلغاء</string>
+
+    <!-- Report & animation -->
+    <string name="apk_report">تقرير APK</string>
+    <string name="terminal_fx">تأثيرات الطرفية المباشرة</string>
+</resources>
