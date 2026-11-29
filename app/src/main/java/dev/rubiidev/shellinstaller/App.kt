@@ -8,6 +8,8 @@ import dev.rubiidev.shellinstaller.backend.ShizukuBackend
 class App : Application() {
     override fun onCreate() {
         super.onCreate()
+        // ✅ Force Arabic locale before any UI is created
+        LocaleHelper.applyForcedLocale(this)
         DynamicColors.applyToActivitiesIfAvailable(this)
         ShizukuBackend.init(this)
         AdbBackend.init(this)
