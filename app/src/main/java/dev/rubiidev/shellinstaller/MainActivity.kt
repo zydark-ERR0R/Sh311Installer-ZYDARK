@@ -1,5 +1,6 @@
 package dev.rubiidev.shellinstaller
 
+import android.content.Context
 import android.content.Intent
 import android.content.res.ColorStateList
 import android.net.Uri
@@ -31,6 +32,11 @@ class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
     private var adbSetupExpanded = false
+
+    // ✅ Force Arabic locale for this activity
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(LocaleHelper.wrap(newBase))
+    }
 
     private val pickFiles =
         registerForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { uris ->
@@ -148,7 +154,6 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    /** Summary card: which backend will actually be used right now. */
     private fun renderActive() {
         val backend = Backends.readyBackendOrNull(this)
         if (backend != null) {
